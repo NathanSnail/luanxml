@@ -944,6 +944,15 @@ function XML_ELEMENT_FUNCS:set(attr, value)
 	return self
 end
 
+---Unsets the given attribute. Returns `self` for chaining purposes.
+---@param attr str
+---@return element
+function XML_ELEMENT_FUNCS:unset(attr)
+	---@cast self element
+	self.attr[attr] = nil
+	return self
+end
+
 ---@return element
 function XML_ELEMENT_FUNCS:clone()
 	---@cast self element
