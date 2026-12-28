@@ -155,7 +155,7 @@ end
 assert_eq(nxml.parse(read("test.xml") or ""):get("name"), "banana")
 local valid = {
 	['<Foo a="2"b="3"><Bar c="3"d="4"/></Foo>'] = true,
-	--['<Foo b="3"a="2"><Bar c="3"d="4"/></Foo>'] = true,
+	['<Foo b="3"a="2"><Bar c="3"d="4"/></Foo>'] = true,
 	['<Foo a="2"b="3"><Bar d="4"c="3"/></Foo>'] = true,
 	['<Foo b="3"a="2"><Bar d="4"c="3"/></Foo>'] = true,
 }
